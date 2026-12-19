@@ -1,0 +1,1243 @@
+{
+    "schemaVersion":  1,
+    "dailySlots":  3,
+    "missions":  [
+                     {
+                         "id":  "first_shift",
+                         "scope":  "world",
+                         "title":  "First Shift",
+                         "icon":  "minecraft:stone_pickaxe",
+                         "description":  "Mine 64 blocks.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  "*",
+                                           "operation":  "sum",
+                                           "target":  64
+                                       }
+                                   ],
+                         "rewardTitle":  "Apprentice"
+                     },
+                     {
+                         "id":  "sample_case",
+                         "scope":  "world",
+                         "title":  "Sample Case",
+                         "icon":  "minecraft:bundle",
+                         "description":  "Mine 25 different block types.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  "*",
+                                           "operation":  "distinct",
+                                           "target":  25
+                                       }
+                                   ],
+                         "rewardTitle":  "Field Geologist"
+                     },
+                     {
+                         "id":  "double_vision",
+                         "scope":  "world",
+                         "title":  "Double Vision",
+                         "icon":  "minecraft:diamond_ore",
+                         "description":  "Mine both kinds of diamond ore at least once.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  [
+                                                           "minecraft:diamond_ore"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1
+                                       },
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  [
+                                                           "minecraft:deepslate_diamond_ore"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1
+                                       }
+                                   ],
+                         "rewardTitle":  "Rock Hound"
+                     },
+                     {
+                         "id":  "stack_of_stacks",
+                         "scope":  "world",
+                         "title":  "A Stack of Stacks",
+                         "icon":  "minecraft:deepslate",
+                         "description":  "Mine 4,096 stone and deepslate blocks in total.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  [
+                                                           "minecraft:stone",
+                                                           "minecraft:deepslate"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  4096
+                                       }
+                                   ],
+                         "rewardTitle":  "Tunnel Engineer"
+                     },
+                     {
+                         "id":  "library_card",
+                         "scope":  "world",
+                         "title":  "Library Card",
+                         "icon":  "minecraft:bookshelf",
+                         "description":  "Craft 15 bookshelves and 1 enchanting table.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:crafted",
+                                           "entries":  [
+                                                           "minecraft:bookshelf"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  15
+                                       },
+                                       {
+                                           "stat":  "minecraft:crafted",
+                                           "entries":  [
+                                                           "minecraft:enchanting_table"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1
+                                       }
+                                   ],
+                         "rewardTitle":  "Archivist"
+                     },
+                     {
+                         "id":  "full_menu",
+                         "scope":  "world",
+                         "title":  "Full Menu",
+                         "icon":  "minecraft:cake",
+                         "description":  "Craft bread, cookies, a pumpkin pie and a cake.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:crafted",
+                                           "entries":  [
+                                                           "minecraft:bread",
+                                                           "minecraft:cookie",
+                                                           "minecraft:pumpkin_pie",
+                                                           "minecraft:cake"
+                                                       ],
+                                           "operation":  "distinct",
+                                           "target":  4
+                                       }
+                                   ],
+                         "rewardTitle":  "Pastry Chef"
+                     },
+                     {
+                         "id":  "lost_and_found",
+                         "scope":  "world",
+                         "title":  "Lost and Found",
+                         "icon":  "minecraft:hopper",
+                         "description":  "Pick up 100 different item types.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:picked_up",
+                                           "entries":  "*",
+                                           "operation":  "distinct",
+                                           "target":  100
+                                       }
+                                   ],
+                         "rewardTitle":  "Collector"
+                     },
+                     {
+                         "id":  "regular_customer",
+                         "scope":  "world",
+                         "title":  "Regular Customer",
+                         "icon":  "minecraft:emerald",
+                         "description":  "Make 50 trades with villagers.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:traded_with_villager"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  50
+                                       }
+                                   ],
+                         "rewardTitle":  "Local Celebrity"
+                     },
+                     {
+                         "id":  "surface_tension",
+                         "scope":  "world",
+                         "title":  "Surface Tension",
+                         "icon":  "minecraft:oak_boat",
+                         "description":  "Travel 10 km by boat.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:boat_one_cm"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1000000
+                                       }
+                                   ],
+                         "rewardTitle":  "River Pilot"
+                     },
+                     {
+                         "id":  "neighbourhood_watch",
+                         "scope":  "world",
+                         "title":  "Neighbourhood Watch",
+                         "icon":  "minecraft:shield",
+                         "description":  "Defeat 10 zombies, 10 skeletons and 5 creepers.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:killed",
+                                           "entries":  [
+                                                           "minecraft:zombie"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  10
+                                       },
+                                       {
+                                           "stat":  "minecraft:killed",
+                                           "entries":  [
+                                                           "minecraft:skeleton"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  10
+                                       },
+                                       {
+                                           "stat":  "minecraft:killed",
+                                           "entries":  [
+                                                           "minecraft:creeper"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  5
+                                       }
+                                   ],
+                         "rewardTitle":  "Night Guard"
+                     },
+                     {
+                         "id":  "down_to_business",
+                         "scope":  "world",
+                         "title":  "Down to Business",
+                         "icon":  "minecraft:ancient_debris",
+                         "description":  "Mine 16 ancient debris.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  [
+                                                           "minecraft:ancient_debris"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  16
+                                       }
+                                   ],
+                         "rewardTitle":  "Debris Inspector"
+                     },
+                     {
+                         "id":  "postcards",
+                         "scope":  "world",
+                         "title":  "Postcards from the End",
+                         "icon":  "minecraft:dragon_egg",
+                         "description":  "Defeat an ender dragon and mine 64 end stone.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:killed",
+                                           "entries":  [
+                                                           "minecraft:ender_dragon"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1
+                                       },
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  [
+                                                           "minecraft:end_stone"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  64
+                                       }
+                                   ],
+                         "rewardTitle":  "End Correspondent"
+                     },
+                     {
+                         "id":  "spare_change",
+                         "scope":  "daily",
+                         "title":  "Spare Change",
+                         "icon":  "minecraft:coal",
+                         "description":  "Mine 12 coal ore blocks of either kind.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  [
+                                                           "minecraft:coal_ore",
+                                                           "minecraft:deepslate_coal_ore"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  12
+                                       }
+                                   ],
+                         "rewardTitle":  "Lamp Lighter"
+                     },
+                     {
+                         "id":  "breadwinner",
+                         "scope":  "daily",
+                         "title":  "Breadwinner",
+                         "icon":  "minecraft:bread",
+                         "description":  "Craft 8 loaves of bread.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:crafted",
+                                           "entries":  [
+                                                           "minecraft:bread"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  8
+                                       }
+                                   ],
+                         "rewardTitle":  "Baker"
+                     },
+                     {
+                         "id":  "errands",
+                         "scope":  "daily",
+                         "title":  "Just Running Errands",
+                         "icon":  "minecraft:leather_boots",
+                         "description":  "Sprint 500 m.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:sprint_one_cm"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  50000
+                                       }
+                                   ],
+                         "rewardTitle":  "Courier"
+                     },
+                     {
+                         "id":  "gone_fishing",
+                         "scope":  "daily",
+                         "title":  "Gone Fishing",
+                         "icon":  "minecraft:fishing_rod",
+                         "description":  "Catch 3 fish.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:fish_caught"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  3
+                                       }
+                                   ],
+                         "rewardTitle":  "Reel Expert"
+                     },
+                     {
+                         "id":  "bulk_order",
+                         "scope":  "daily",
+                         "title":  "Bulk Order",
+                         "icon":  "minecraft:torch",
+                         "description":  "Craft 64 torches.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:crafted",
+                                           "entries":  [
+                                                           "minecraft:torch"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  64
+                                       }
+                                   ],
+                         "rewardTitle":  "Light Distributor"
+                     },
+                     {
+                         "id":  "take_five",
+                         "scope":  "daily",
+                         "title":  "Take Five",
+                         "icon":  "minecraft:grass_block",
+                         "description":  "Mine 5 different block types.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  "*",
+                                           "operation":  "distinct",
+                                           "target":  5
+                                       }
+                                   ],
+                         "rewardTitle":  "Groundskeeper"
+                     },
+                     {
+                         "id":  "checking_again",
+                         "scope":  "daily",
+                         "title":  "Maybe It Restocked",
+                         "icon":  "minecraft:chest",
+                         "description":  "Open chests 12 times.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:open_chest"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  12
+                                       }
+                                   ],
+                         "rewardTitle":  "Inventory Auditor"
+                     },
+                     {
+                         "id":  "bunny_hop",
+                         "scope":  "daily",
+                         "title":  "Bunny Hop",
+                         "icon":  "minecraft:rabbit_foot",
+                         "description":  "Jump 80 times.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:jump"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  80
+                                       }
+                                   ],
+                         "rewardTitle":  "Frequent Flyer"
+                     },
+                     {
+                         "id":  "night_shift",
+                         "scope":  "daily",
+                         "title":  "Night Shift",
+                         "icon":  "minecraft:rotten_flesh",
+                         "description":  "Defeat 4 zombies and 2 skeletons.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:killed",
+                                           "entries":  [
+                                                           "minecraft:zombie"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  4
+                                       },
+                                       {
+                                           "stat":  "minecraft:killed",
+                                           "entries":  [
+                                                           "minecraft:skeleton"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  2
+                                       }
+                                   ],
+                         "rewardTitle":  "Graveyard Clerk"
+                     },
+                     {
+                         "id":  "farm_call",
+                         "scope":  "daily",
+                         "title":  "Farm Call",
+                         "icon":  "minecraft:wheat",
+                         "description":  "Breed animals 3 times.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:animals_bred"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  3
+                                       }
+                                   ],
+                         "rewardTitle":  "Matchmaker"
+                     },
+                     {
+                         "id":  "small_talk",
+                         "scope":  "daily",
+                         "title":  "Small Talk",
+                         "icon":  "minecraft:bell",
+                         "description":  "Talk to villagers 5 times and complete 1 trade.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:talked_to_villager"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  5
+                                       },
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:traded_with_villager"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1
+                                       }
+                                   ],
+                         "rewardTitle":  "Town Crier"
+                     },
+                     {
+                         "id":  "beach_day",
+                         "scope":  "daily",
+                         "title":  "Beach Day",
+                         "icon":  "minecraft:sand",
+                         "description":  "Mine 32 sand and swim 100 m.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  [
+                                                           "minecraft:sand"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  32
+                                       },
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:swim_one_cm"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  10000
+                                       }
+                                   ],
+                         "rewardTitle":  "Sand Sculptor"
+                     },
+                     {
+                         "id":  "cave_commute",
+                         "scope":  "session",
+                         "title":  "Cave Commute",
+                         "icon":  "minecraft:iron_pickaxe",
+                         "description":  "Mine 256 blocks and craft 32 torches this session.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  "*",
+                                           "operation":  "sum",
+                                           "target":  256
+                                       },
+                                       {
+                                           "stat":  "minecraft:crafted",
+                                           "entries":  [
+                                                           "minecraft:torch"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  32
+                                       }
+                                   ],
+                         "rewardTitle":  "Shift Supervisor"
+                     },
+                     {
+                         "id":  "ore_sampler",
+                         "scope":  "session",
+                         "title":  "Ore Sampler",
+                         "icon":  "minecraft:raw_iron",
+                         "description":  "Mine at least one coal, iron and copper ore block this session. Both stone variants count.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  [
+                                                           "minecraft:coal_ore",
+                                                           "minecraft:deepslate_coal_ore"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1
+                                       },
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  [
+                                                           "minecraft:iron_ore",
+                                                           "minecraft:deepslate_iron_ore"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1
+                                       },
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  [
+                                                           "minecraft:copper_ore",
+                                                           "minecraft:deepslate_copper_ore"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1
+                                       }
+                                   ],
+                         "rewardTitle":  "Prospector"
+                     },
+                     {
+                         "id":  "mini_triathlon",
+                         "scope":  "session",
+                         "title":  "Mini Triathlon",
+                         "icon":  "minecraft:compass",
+                         "description":  "Walk 250 m, sprint 250 m and swim 50 m this session.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:walk_one_cm"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  25000
+                                       },
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:sprint_one_cm"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  25000
+                                       },
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:swim_one_cm"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  5000
+                                       }
+                                   ],
+                         "rewardTitle":  "Trailblazer"
+                     },
+                     {
+                         "id":  "odd_jobs",
+                         "scope":  "session",
+                         "title":  "Odd Jobs",
+                         "icon":  "minecraft:crafting_table",
+                         "description":  "Craft 10 different item types this session.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:crafted",
+                                           "entries":  "*",
+                                           "operation":  "distinct",
+                                           "target":  10
+                                       }
+                                   ],
+                         "rewardTitle":  "Jack of All Trades"
+                     },
+                     {
+                         "id":  "house_call",
+                         "scope":  "session",
+                         "title":  "House Call",
+                         "icon":  "minecraft:iron_sword",
+                         "description":  "Defeat 5 different entity types this session.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:killed",
+                                           "entries":  "*",
+                                           "operation":  "distinct",
+                                           "target":  5
+                                       }
+                                   ],
+                         "rewardTitle":  "Pest Control"
+                     },
+                     {
+                         "id":  "glassworks",
+                         "scope":  "session",
+                         "title":  "Glassworks",
+                         "icon":  "minecraft:glass_pane",
+                         "description":  "Mine 32 sand and craft 16 glass panes this session.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:mined",
+                                           "entries":  [
+                                                           "minecraft:sand"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  32
+                                       },
+                                       {
+                                           "stat":  "minecraft:crafted",
+                                           "entries":  [
+                                                           "minecraft:glass_pane"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  16
+                                       }
+                                   ],
+                         "rewardTitle":  "Glazier"
+                     },
+                     {
+                         "id":  "no_fixed_address",
+                         "scope":  "world",
+                         "title":  "No Fixed Address",
+                         "icon":  "minecraft:straw_bed",
+                         "description":  "Sleep in a straw bed 3 times.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:sleep_in_straw_bed"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  3
+                                       }
+                                   ],
+                         "rewardTitle":  "Happy Camper",
+                         "secretHint":  "Try a bed that forgets where you live."
+                     },
+                     {
+                         "id":  "warranty_void",
+                         "scope":  "world",
+                         "title":  "Warranty Void",
+                         "icon":  "minecraft:wooden_pickaxe",
+                         "description":  "Wear out a wooden pickaxe, a stone pickaxe and an iron pickaxe.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:broken",
+                                           "entries":  [
+                                                           "minecraft:wooden_pickaxe",
+                                                           "minecraft:stone_pickaxe",
+                                                           "minecraft:iron_pickaxe"
+                                                       ],
+                                           "operation":  "distinct",
+                                           "target":  3
+                                       }
+                                   ],
+                         "rewardTitle":  "Warranty Inspector",
+                         "secretHint":  "Use the old tools until the end."
+                     },
+                     {
+                         "id":  "complaint_desk",
+                         "scope":  "world",
+                         "title":  "Complaint Desk",
+                         "icon":  "minecraft:villager_spawn_egg",
+                         "description":  "Talk to villagers 100 times.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:talked_to_villager"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  100
+                                       }
+                                   ],
+                         "rewardTitle":  "Professional Haggler",
+                         "secretHint":  "The villagers know your voice."
+                     },
+                     {
+                         "id":  "unscheduled_donation",
+                         "scope":  "world",
+                         "title":  "Unscheduled Donation",
+                         "icon":  "minecraft:diamond",
+                         "description":  "Drop a diamond.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:dropped",
+                                           "entries":  [
+                                                           "minecraft:diamond"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1
+                                       }
+                                   ],
+                         "rewardTitle":  "Accidental Philanthropist",
+                         "secretHint":  "Keep your drop key away from valuables."
+                     },
+                     {
+                         "id":  "wheres_my_stuff",
+                         "scope":  "world",
+                         "title":  "Where Did I Put It?",
+                         "icon":  "minecraft:trapped_chest",
+                         "description":  "Open chests 1,000 times.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:custom",
+                                           "entries":  [
+                                                           "minecraft:open_chest"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1000
+                                       }
+                                   ],
+                         "rewardTitle":  "Chief Rummager",
+                         "secretHint":  "Surely it was in this one."
+                     },
+                     {
+                         "id":  "spare_table",
+                         "scope":  "world",
+                         "title":  "I Had One at Home",
+                         "icon":  "minecraft:crafting_table",
+                         "description":  "Craft 20 crafting tables.",
+                         "allOf":  [
+                                       {
+                                           "stat":  "minecraft:crafted",
+                                           "entries":  [
+                                                           "minecraft:crafting_table"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  20
+                                       }
+                                   ],
+                         "rewardTitle":  "Serial Carpenter",
+                         "secretHint":  "One workbench should have been enough."
+                     },
+                     {
+                         "id":  "freeze_welcome",
+                         "scope":  "world",
+                         "title":  "Cold Welcome",
+                         "description":  "Enter Ice Caves while the journal is installed.",
+                         "rewardTitle":  "Cave Explorer",
+                         "icon":  "minecraft:compass",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:ledger_ice_visits"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1,
+                                           "stat":  "minecraft:custom"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_crystals",
+                         "scope":  "world",
+                         "title":  "Crystal Collector",
+                         "description":  "Mine 25 Ice Crystals.",
+                         "rewardTitle":  "Crystal Hunter",
+                         "icon":  "minecraft:ice_crystal",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:ice_crystal"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  25,
+                                           "stat":  "minecraft:mined"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_brittle",
+                         "scope":  "world",
+                         "title":  "Walking on Thin Ice",
+                         "description":  "Pick up 16 Brittle Ice blocks.",
+                         "rewardTitle":  "Risk Taker",
+                         "icon":  "minecraft:brittle_ice",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:brittle_ice"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  16,
+                                           "stat":  "minecraft:picked_up"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_packed",
+                         "scope":  "world",
+                         "title":  "Ice Breaker",
+                         "description":  "Mine 256 Packed Ice blocks.",
+                         "rewardTitle":  "Ice Breaker",
+                         "icon":  "minecraft:packed_ice",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:packed_ice"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  256,
+                                           "stat":  "minecraft:mined"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_blue",
+                         "scope":  "world",
+                         "title":  "Frozen Assets",
+                         "description":  "Pick up 64 Blue Ice blocks.",
+                         "rewardTitle":  "Ice Merchant",
+                         "icon":  "minecraft:blue_ice",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:blue_ice"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  64,
+                                           "stat":  "minecraft:picked_up"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_snow",
+                         "scope":  "world",
+                         "title":  "Snow Business",
+                         "description":  "Craft 128 Snow Bricks.",
+                         "rewardTitle":  "Snow Architect",
+                         "icon":  "minecraft:snow_bricks",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:snow_bricks"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  128,
+                                           "stat":  "minecraft:crafted"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_fortress",
+                         "scope":  "world",
+                         "title":  "Frozen Fortress",
+                         "description":  "Craft 256 Packed Ice Bricks.",
+                         "rewardTitle":  "Frost Architect",
+                         "icon":  "minecraft:packed_ice_bricks",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:packed_ice_bricks"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  256,
+                                           "stat":  "minecraft:crafted"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_calcite",
+                         "scope":  "world",
+                         "title":  "Calcium Overload",
+                         "description":  "Mine 500 Calcite blocks.",
+                         "rewardTitle":  "Geologist",
+                         "icon":  "minecraft:calcite",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:calcite"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  500,
+                                           "stat":  "minecraft:mined"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_polish",
+                         "scope":  "world",
+                         "title":  "Polished Perfection",
+                         "description":  "Craft 128 Polished Calcite blocks.",
+                         "rewardTitle":  "Stone Mason",
+                         "icon":  "minecraft:polished_calcite",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:polished_calcite"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  128,
+                                           "stat":  "minecraft:crafted"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_shoulder",
+                         "scope":  "world",
+                         "title":  "The Cold Shoulder",
+                         "description":  "Defeat a Frostbite.",
+                         "rewardTitle":  "Cold Survivor",
+                         "icon":  "minecraft:ice_ball",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:frostbite"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1,
+                                           "stat":  "minecraft:killed"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_exterminator",
+                         "scope":  "world",
+                         "title":  "Frostbite Exterminator",
+                         "description":  "Defeat 50 Frostbites.",
+                         "rewardTitle":  "Frost Slayer",
+                         "icon":  "minecraft:iron_sword",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:frostbite"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  50,
+                                           "stat":  "minecraft:killed"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_war",
+                         "scope":  "world",
+                         "title":  "Cold War",
+                         "description":  "Defeat 25 Frostbites and 25 Strays.",
+                         "rewardTitle":  "Arctic Warrior",
+                         "icon":  "minecraft:bow",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:frostbite"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  25,
+                                           "stat":  "minecraft:killed"
+                                       },
+                                       {
+                                           "entries":  [
+                                                           "minecraft:stray"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  25,
+                                           "stat":  "minecraft:killed"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_sender",
+                         "scope":  "world",
+                         "title":  "Return to Sender",
+                         "description":  "Earn What Goes Around Comes Around by defeating a Frostbite with its own Ice Ball.",
+                         "rewardTitle":  "Ice Sniper",
+                         "icon":  "minecraft:ice_ball",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:ledger_return_advancement"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1,
+                                           "stat":  "minecraft:custom"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_pitcher",
+                         "scope":  "world",
+                         "title":  "Snowball\u0027s Angry Cousin",
+                         "description":  "Use 100 Ice Balls.",
+                         "rewardTitle":  "Ice Pitcher",
+                         "icon":  "minecraft:ice_ball",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:ice_ball"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  100,
+                                           "stat":  "minecraft:used"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_antifreeze",
+                         "scope":  "world",
+                         "title":  "Antifreeze",
+                         "description":  "Stay alive until a recorded Freezing effect wears off.",
+                         "rewardTitle":  "Warm Blooded",
+                         "icon":  "minecraft:potion",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:ledger_freezing_survived"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1,
+                                           "stat":  "minecraft:custom"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_storage",
+                         "scope":  "world",
+                         "title":  "Cold Storage",
+                         "description":  "Pick up 1,024 Packed Ice blocks.",
+                         "rewardTitle":  "Refrigeration Expert",
+                         "icon":  "minecraft:packed_ice",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:packed_ice"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1024,
+                                           "stat":  "minecraft:picked_up"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_flurry",
+                         "scope":  "world",
+                         "title":  "Flurry Fan",
+                         "description":  "Pick up the Flurry music disc.",
+                         "rewardTitle":  "Frozen DJ",
+                         "icon":  "minecraft:music_disc_flurry",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:music_disc_flurry"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1,
+                                           "stat":  "minecraft:picked_up"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_winter",
+                         "scope":  "world",
+                         "title":  "Underground Winter",
+                         "description":  "Record 30 minutes inside Ice Caves.",
+                         "rewardTitle":  "Cave Resident",
+                         "icon":  "minecraft:clock",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:ledger_ice_ticks"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  36000,
+                                           "stat":  "minecraft:custom"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_explorer",
+                         "scope":  "world",
+                         "title":  "Polar Expedition",
+                         "description":  "Travel 5,000 metres inside Ice Caves while tracking.",
+                         "rewardTitle":  "Arctic Explorer",
+                         "icon":  "minecraft:compass",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:ledger_ice_cm"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  500000,
+                                           "stat":  "minecraft:custom"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_age",
+                         "scope":  "world",
+                         "title":  "Ice Age",
+                         "description":  "Mine 10,000 ice, packed ice, blue ice, brittle ice or ice crystals.",
+                         "rewardTitle":  "Ice Age Legend",
+                         "icon":  "minecraft:blue_ice",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:ice",
+                                                           "minecraft:packed_ice",
+                                                           "minecraft:blue_ice",
+                                                           "minecraft:brittle_ice",
+                                                           "minecraft:ice_crystal"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  10000,
+                                           "stat":  "minecraft:mined"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "freeze_drip",
+                         "scope":  "world",
+                         "title":  "Watch Your Head",
+                         "description":  "Mine 32 icicles.",
+                         "rewardTitle":  "Ceiling Inspector",
+                         "icon":  "minecraft:icicle",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:icicle"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  32,
+                                           "stat":  "minecraft:mined"
+                                       }
+                                   ],
+                         "secretHint":  "Look up before you look down."
+                     },
+                     {
+                         "id":  "freeze_vinyl",
+                         "scope":  "world",
+                         "title":  "Cold Pressing",
+                         "description":  "Pick up Flurry and craft a jukebox.",
+                         "rewardTitle":  "Sleeve Notes",
+                         "icon":  "minecraft:jukebox",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:music_disc_flurry"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1,
+                                           "stat":  "minecraft:picked_up"
+                                       },
+                                       {
+                                           "entries":  [
+                                                           "minecraft:jukebox"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1,
+                                           "stat":  "minecraft:crafted"
+                                       }
+                                   ],
+                         "secretHint":  "Make somewhere to play that record."
+                     },
+                     {
+                         "id":  "freeze_pillar",
+                         "scope":  "world",
+                         "title":  "Structural Support",
+                         "description":  "Craft 64 calcite pillars.",
+                         "rewardTitle":  "Cave Contractor",
+                         "icon":  "minecraft:calcite_pillar",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:calcite_pillar"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  64,
+                                           "stat":  "minecraft:crafted"
+                                       }
+                                   ],
+                         "secretHint":  "Give the ceiling something to think about."
+                     },
+                     {
+                         "id":  "freeze_tiled",
+                         "scope":  "world",
+                         "title":  "Frosted Finish",
+                         "description":  "Craft 64 chiseled packed ice.",
+                         "rewardTitle":  "Ice Sculptor",
+                         "icon":  "minecraft:chiseled_packed_ice",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:chiseled_packed_ice"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  64,
+                                           "stat":  "minecraft:crafted"
+                                       }
+                                   ],
+                         "secretHint":  "Plain packed ice is only a draft."
+                     },
+                     {
+                         "id":  "freeze_shoeless",
+                         "scope":  "world",
+                         "title":  "Cold Feet",
+                         "description":  "Spend one minute on ice without boots while tracking.",
+                         "rewardTitle":  "Barefoot Legend",
+                         "icon":  "minecraft:leather_boots",
+                         "allOf":  [
+                                       {
+                                           "entries":  [
+                                                           "minecraft:ledger_bare_ice_ticks"
+                                                       ],
+                                           "operation":  "sum",
+                                           "target":  1200,
+                                           "stat":  "minecraft:custom"
+                                       }
+                                   ],
+                         "secretHint":  "Try leaving the boots at home."
+                     }
+                 ]
+}

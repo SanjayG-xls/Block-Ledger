@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "blockledger",
+  "version": "${version}",
+  "name": "Block Ledger",
+  "description": "Explore your Minecraft world through detailed statistics, personal records, challenges and collectible milestones.",
+  "authors": ["Sanjay G"], "environment": "client",
+  "entrypoints": {"client": ["dev.sanjay.blockledger.BlockLedger"], "modmenu": ["dev.sanjay.blockledger.ModMenuIntegration"]},
+  "icon": "assets/blockledger/textures/gui/icon.png", "mixins": ["blockledger.mixins.json"],
+  "depends": {"fabricloader": ">=0.20.1", "minecraft": "26.4.1", "java": ">=25", "fabric-api": ">=0.170.0+26.4.1"}
+}

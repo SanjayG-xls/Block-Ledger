@@ -1,0 +1,121 @@
+{
+  "purpose": "Test input only. Never load in gameplay or package in the mod JAR. This is a deliberately small catalog for regression tests, not the real Minecraft registry.",
+  "scope": "world",
+  "validSync": true,
+  "blockCatalog": [
+    "minecraft:stone",
+    "minecraft:dirt",
+    "minecraft:deepslate",
+    "minecraft:sand",
+    "minecraft:oak_log",
+    "minecraft:coal_ore",
+    "minecraft:iron_ore",
+    "minecraft:gold_ore",
+    "minecraft:diamond_ore",
+    "minecraft:emerald_ore",
+    "minecraft:obsidian",
+    "minecraft:netherrack"
+  ],
+  "minedSparse": {
+    "minecraft:stone": 100,
+    "minecraft:dirt": 64,
+    "minecraft:deepslate": 48,
+    "minecraft:sand": 32,
+    "minecraft:oak_log": 24,
+    "minecraft:coal_ore": 16,
+    "minecraft:iron_ore": 12,
+    "minecraft:gold_ore": 5,
+    "minecraft:diamond_ore": 3
+  },
+  "expectedBlocks": {
+    "all": 12,
+    "mined": 9,
+    "notMined": 3,
+    "atLeast100": 1,
+    "totalMined": 304,
+    "oreSearch": 5,
+    "oreSearchNotMined": 1
+  },
+  "mobs": {
+    "minecraft:zombie": {
+      "killed": 84,
+      "killed_by": 3
+    },
+    "minecraft:skeleton": {
+      "killed": 52,
+      "killed_by": 5
+    },
+    "minecraft:creeper": {
+      "killed": 37,
+      "killed_by": 8
+    },
+    "minecraft:spider": {
+      "killed": 31,
+      "killed_by": 1
+    },
+    "minecraft:cow": {
+      "killed": 24,
+      "killed_by": 0
+    },
+    "minecraft:pig": {
+      "killed": 18,
+      "killed_by": 0
+    },
+    "minecraft:sheep": {
+      "killed": 16,
+      "killed_by": 0
+    },
+    "minecraft:slime": {
+      "killed": 12,
+      "killed_by": 1
+    },
+    "minecraft:fox": {
+      "killed": 7,
+      "killed_by": 0
+    },
+    "minecraft:bee": {
+      "killed": 4,
+      "killed_by": 0
+    },
+    "minecraft:turtle": {
+      "killed": 0,
+      "killed_by": 0
+    },
+    "minecraft:ghast": {
+      "killed": 0,
+      "killed_by": 0
+    }
+  },
+  "generalRaw": {
+    "minecraft:crouch_one_cm": 555,
+    "minecraft:sprint_one_cm": 1469,
+    "minecraft:walk_one_cm": 1885,
+    "minecraft:jump": 14
+  },
+  "updatesAfterInitialSnapshot": [
+    {
+      "changedMined": {
+        "minecraft:stone": 102
+      },
+      "expectedStoneWorld": 102,
+      "expectedStoneSession": 2,
+      "expectedWorldTotal": 306
+    },
+    {
+      "changedMined": {
+        "minecraft:dirt": 65
+      },
+      "expectedStoneWorld": 102,
+      "expectedStoneSession": 2,
+      "expectedWorldTotal": 307
+    },
+    {
+      "changedMined": {
+        "minecraft:dirt": 65
+      },
+      "expectedStoneWorld": 102,
+      "expectedStoneSession": 2,
+      "expectedWorldTotal": 307
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "blockledger_gametest",
+  "version": "1",
+  "environment": "client",
+  "entrypoints": {"fabric-client-gametest": ["dev.sanjay.blockledger.JournalGameTest"]},
+  "depends": {"blockledger": "*"}
+}

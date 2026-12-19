@@ -1,0 +1,15 @@
+{
+  "frameShadow": "#0E1116",
+  "slot": "#171C24",
+  "surface": "#252B34",
+  "bevel": "#586371",
+  "copper": "#D88A55",
+  "selected": "#236457",
+  "patinaHighlight": "#6DCBB1",
+  "focus": "#FFC86A",
+  "text": "#F6F1DF",
+  "secondary": "#B5C0CA",
+  "positive": "#B7E878",
+  "danger": "#FF9382",
+  "input": "#10151B"
+}
