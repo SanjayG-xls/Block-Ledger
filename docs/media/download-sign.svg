@@ -1,0 +1,23 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-labelledby="title">
+  <title id="title">Download Block Ledger. Version 1.1.0 for Minecraft 26.4.1 and Fabric.</title>
+  <defs>
+    <pattern id="tiles" width="64" height="32" patternUnits="userSpaceOnUse">
+      <path fill="#263241" d="M0 0h30v14H0zm32 16h30v14H32z"/>
+      <path fill="#344253" d="M0 0h30v2H0zm32 16h30v2H32z"/>
+    </pattern>
+  </defs>
+  <path fill="#0a0f17" d="M16 0h868v8h8v8h8v148h-8v8h-8v8H16v-8H8v-8H0V16h8V8h8z"/>
+  <path fill="#965034" d="M16 8h868v8h8v148h-8v8H16v-8H8V16h8z"/>
+  <path fill="#f3aa70" d="M16 8h868v8H16zM8 16h8v148H8z"/>
+  <path fill="#5d3229" d="M16 164h868v8H16zm868-148h8v148h-8z"/>
+  <path fill="#18212e" d="M24 20h852v140H24z"/>
+  <path fill="url(#tiles)" opacity=".52" d="M24 20h852v140H24z"/>
+  <path fill="#d58a59" d="M24 20h24v6H30v18h-6zm828 0h24v24h-6V26h-18zM24 136h6v18h18v6H24zm846 0h6v24h-24v-6h18z"/>
+  <path fill="#51b9a9" d="M68 20h48v5H68zm716 135h48v5h-48z"/>
+  <path fill="#0c131f" d="M51 44h102v92H51z"/>
+  <path fill="#2c3d4d" d="M55 48h94v84H55z"/>
+  <path fill="#76d6bf" d="M96 61h12v27h16l-22 22-22-22h16zm-20 51h52v8H76z"/>
+  <path fill="#a46240" d="M172 48h3v84h-3z"/>
+  <text x="203" y="94" fill="#fff2d8" font-family="DejaVu Sans, Arial, sans-serif" font-size="48" font-weight="800">DOWNLOAD BLOCK LEDGER</text>
+  <text x="206" y="125" fill="#91e1d0" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="2">v1.1.0 · MINECRAFT 26.4.1 · FABRIC</text>
+</svg>

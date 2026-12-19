@@ -7,7 +7,10 @@
 <p align="center"><strong>Every block tells a story.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/SanjayG-xls/Block-Ledger/releases/download/v1.1.0/blockledger-1.1.0%2Bmc26.4.1.jar"><img src="https://img.shields.io/badge/Download-v1.1.0-E8A462?style=for-the-badge&logo=github" alt="Download Block Ledger v1.1.0 JAR"></a>
+  <a href="https://github.com/SanjayG-xls/Block-Ledger/releases/download/v1.1.0/blockledger-1.1.0%2Bmc26.4.1.jar"><img src="docs/media/download-sign.svg" width="900" alt="Download Block Ledger v1.1.0 for Minecraft 26.4.1 Fabric"></a>
+</p>
+
+<p align="center">
   <a href="https://youtu.be/-pE2xlQMuw4"><img src="https://img.shields.io/badge/Watch-Trailer-DC2626?style=for-the-badge&logo=youtube" alt="Watch the official trailer"></a>
 </p>
 <p align="center">
